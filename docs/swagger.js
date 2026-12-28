@@ -8,6 +8,10 @@ const swaggerSpec = {
   },
   servers: [
     {
+      url: 'https://0063-armada-ku-pws.vercel.app',
+      description: 'Production Server (Vercel)',
+    },
+    {
       url: 'http://localhost:3000',
       description: 'Local Development Server',
     },
